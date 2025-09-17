@@ -1,0 +1,12 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@/*": ["./*"],
+      "core/*": ["../../types/core/exposes/*"],
+      "workflow/*": ["../../types/workflow/exposes/*"]
+    }
+  },
+  "include": ["./"]
+}

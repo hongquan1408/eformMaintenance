@@ -1,0 +1,53 @@
+{
+  "name": "sp_app-de-nghi-xuat-hoa-don",
+  "private": true,
+  "version": "1.0.0",
+  "license": "SPS Viet Nam.JSC",
+  "author": {
+    "name": "Cuong Nguyen",
+    "url": "https://github.com/anhcuong203"
+  },
+  "scripts": {
+    "build": "rsbuild build --env-mode testing",
+    "build:hosted": "rsbuild build --env-mode production.hosted",
+    "start": "rsbuild dev",
+    "format": "prettier --write .",
+    "lint": "eslint .",
+    "preview": "rsbuild preview",
+    "create:com": "node templates/component.js",
+    "create:lib": "node templates/library.js",
+    "create:service": "node templates/service.js",
+    "create:style": "node templates/style.js"
+  },
+  "devDependencies": {
+    "@eslint/compat": "^1.1.0",
+    "@eslint/js": "^9.5.0",
+    "@rsbuild/core": "1.2.18",
+    "@rsbuild/plugin-react": "1.1.1",
+    "@types/node": "^20.14.8",
+    "@types/react": "18.3.5",
+    "@types/react-dom": "18.3.0",
+    "@typescript-eslint/eslint-plugin": "7.18.0",
+    "@typescript-eslint/parser": "7.18.0",
+    "eslint": "9.23.0",
+    "eslint-config-airbnb": "19.0.4",
+    "eslint-import-resolver-alias": "1.1.2",
+    "eslint-import-resolver-typescript": "3.6.3",
+    "eslint-plugin-react": "7.37.2",
+    "eslint-plugin-react-hooks": "5.2.0",
+    "globals": "15.11.0",
+    "prettier": "3.3.3",
+    "react-compiler-runtime": "19.0.0-beta-21e868a-20250216",
+    "typescript": "5.6.3",
+    "typescript-eslint": "7.18.0"
+  },
+  "dependencies": {
+    "@fluentui/react-components": "9.64.0",
+    "@fluentui/react-icons": "2.0.300",
+    "axios": "^1.11.0",
+    "dayjs": "^1.11.13",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.27.0"
+  }
+}
